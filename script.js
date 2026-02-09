@@ -1,4 +1,3 @@
-// Countdown Timer (Example Date - Change Later)
 const countdownElement = document.getElementById("countdown");
 
 const eventDate = new Date("March 15, 2026 09:00:00").getTime();
@@ -22,8 +21,6 @@ const timer = setInterval(() => {
 
 }, 1000);
 
-
-// Smooth Scroll
 document.querySelectorAll('a[href^="#"]').forEach(anchor => {
     anchor.addEventListener("click", function(e) {
         e.preventDefault();
